@@ -36,6 +36,21 @@ venv.bak/
 node_modules/
 jspm_packages/
 
+# App build artifacts (do not commit built assets or copied sources)
+crm_override/public/
+crm_override/www/
+
+# Frontend workspace cache and generated files
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/components.d.ts
+frontend/auto-imports.d.ts
+
+# The frontend/src is regenerated from the upstream CRM during prebuild
+frontend/src/
+
 # IDEs and editors
 .vscode/
 .vs/
